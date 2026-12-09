@@ -15,7 +15,7 @@ EigenFrame is astrophotography preprocessing for monochrome XISF and FITS librar
 
 **Calibrate and verify.** Build bias, dark and flat masters from your own frames, or bring in masters you built elsewhere. Every light carries its own bias, dark and flat assignment, matched on camera signature, exposure, set-temp tolerance and flat epoch. Thumbnails render calibrated wherever masters are assigned, so an over- or under-correcting flat shows up in seconds.
 
-**Judge your flats.** Each night and filter of flats gets a verdict, separating a one-off contaminated frame from dew building through the run from a real change in the optical train.
+**Judge your flats.** Each night and filter of flats gets a verdict, separating a one-off contaminated frame from dew building through the run from a real change in the optical train, and unlit or saturated frames are flagged on their level. Build a rig's flat masters for months of nights in one background run, from a checklist that gives each master its evidence and the reason it is or is not ready. When a master has replaced a night's flats, delete them permanently from the Flats page, behind a confirmation that lists every file and the master that replaces it.
 
 **Register and stack.** Frames are fitted to one alignment reference per target and rig from the star catalogs alone. Flip any frame against the reference to judge the fit yourself, then accept, lock or reset it. Integration applies calibration inline, with pixel repair, quality weighting, localized normalization and tunable rejection, dialed in against a single-tile stacking lab before you commit the full stack.
 
@@ -58,6 +58,7 @@ EigenFrame is astrophotography preprocessing for monochrome XISF and FITS librar
 - [Use masters you built elsewhere](./calibration/use-masters-you-built-elsewhere.md)
 - [Flat epochs](./calibration/flat-epochs.md)
 - [Flat quality verdicts](./calibration/flat-quality-verdicts.md)
+- [Delete flats](./calibration/delete-flats.md)
 - [When calibration is not applied](./calibration/when-calibration-does-not-bind.md)
 
 ## Register and stack

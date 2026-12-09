@@ -13,7 +13,7 @@ A [fit](#fit) you confirmed by eye in the Alignment Viewer. An accepted fit is l
 
 ## Activity tray
 
-The running list of background work: scans, re-index passes, star detection, background preparation of new frames, alignment runs, stacks, and update downloads. Open it to watch progress or cancel a job after navigating away from the page that started it.
+The running list of background work: scans, re-index passes, star detection, background preparation of new frames, alignment runs, flat analysis, flat deletes, flat master builds, stacks, and update downloads. Open it to watch progress or cancel a job after navigating away from the page that started it.
 
 ## Aligned
 
@@ -57,7 +57,7 @@ The rotation, scale, and translation that maps one frame onto the [alignment ref
 
 ## Flat verdict
 
-The badge on a night and filter of flats: **Clean**, **Flagged frames**, **Whole batch suspect**, **Possible dew**, **Rotation groups**, or **Boundary candidate**. It says whether that batch is trustworthy on its own and whether it still matches the flats around it. See [flat quality verdicts](../calibration/flat-quality-verdicts.md).
+The badge on a night and filter of flats: **Clean**, **Flagged frames**, **Whole batch suspect**, **Possible dew**, **Rotation groups**, **Unlit**, **Saturated**, or **Boundary candidate**. It says whether that batch is trustworthy on its own and whether it still matches the flats around it. See [flat quality verdicts](../calibration/flat-quality-verdicts.md).
 
 ## Flip
 
@@ -134,6 +134,10 @@ A combining run and the [master](#master) it produces. Restacking adds a new mas
 ## Target
 
 One object name on one [rig](#rig). The object string is read literally from the header, with no normalization and no fuzzy matching, so the same object on two rigs is two targets. See [targets](../library/targets.md).
+
+## Target level
+
+The range of median level, as a share of full scale, a rig's flats should fall in: 30 to 70% by default, set per rig. A set outside it reads **dim** or **bright** and is left unchecked on Build masters. Its flats are not flagged. See [the rig's flat settings](../calibration/build-flat-masters.md#the-rigs-flat-settings).
 
 ## Unclassified
 

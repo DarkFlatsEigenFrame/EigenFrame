@@ -59,7 +59,7 @@ The calibration assignment step looks for a flat master matching the light's fil
 - **The match fields don't line up.** The frame dimensions, binning, or filter differ between the light and the candidate flat.
 - **No flat sits within the rig's flat rotation tolerance of the light's rotator angle,** on a rig whose flats depend on rotator angle. The row names the nearest flat and offers it in one click. See [flats and rotator angle](../calibration/how-calibration-is-assigned.md#flats-and-rotator-angle).
 
-The session and target pages show the specific unresolved reason next to the affected frames, along with a link to build a flat for that filter and date when one is missing.
+The session and target pages show the specific unresolved reason next to the affected frames, along with a link to build a flat for that filter and date when one is missing. For many nights at once, **Build masters** on the rig's Flats page lists every master the rig could build, with the reason each row is unchecked. See [building masters for many nights at once](../calibration/build-flat-masters.md#building-masters-for-many-nights-at-once).
 
 ## Alignment fails on many frames
 
@@ -89,6 +89,8 @@ A stack fails when one of its source frames couldn't be prepared, usually a deco
 ## A flat master build failed
 
 Open that night's filter in the flat dock. A banner at the top reads **✗ build failed**, or **✓ master · last rebuild failed** where an earlier attempt already produced a master, and carries the error text with a **Retry** button beside it. Retry resubmits the same build, and the banner clears once an attempt succeeds. The same night's row under Flats this night reads **✗ last rebuild failed** until then.
+
+On **Build masters**, a failed master is listed under the progress line with its error, and its row reads **The last build failed**. Once the build has ended, **Retry and resume** checks that master again and builds it with every other checked master of those nights not built yet.
 
 A failure that names a source flat is the decode problem described above: reject that frame and retry. The Stacks page holds the full record of the attempt, and in the Activity tray the job's error line expands to its full text when you select it.
 

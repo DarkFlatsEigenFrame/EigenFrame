@@ -84,7 +84,7 @@ A flat that differs only in frame count or in when it was added never moves a li
 
 An automatic bias stays on its master while that master still matches and can be used. An automatic dark does the same, and also moves to a dark whose set temperature is strictly nearer the light's, such as one you have just built. A dark at an equal distance never moves a light.
 
-On a large rig the re-evaluation runs in the background, as **Re-evaluating flat assignments** on the Activity tray, with **Stop**.
+On a large rig the re-evaluation runs in the background, as **Re-evaluating flat assignments** on the Activity tray, with **Stop**. While flat masters are being built from **Build masters**, the re-evaluation waits, and it assigns the new masters once the build ends.
 
 When assignments move, the target's filter tab says so under its calibration status line, for example `45 G lights were reassigned to a closer-matching flat`. **Show** lists each change, from the earlier flat to the new one, with its light count and reason, and **Restore previous** puts that group back on its earlier flat as your choice. **Dismiss** hides the line until the next change. Where finished masters include moved lights, the line counts them (`2 masters include these lights`), and each such master's row on the target's filter tab and the Stacks page reads, for example, `11 of 45 lights were reassigned a different flat after this master was built`.
 

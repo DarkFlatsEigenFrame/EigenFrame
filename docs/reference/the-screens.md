@@ -33,7 +33,11 @@ One card per rig, discovered from your frame headers. From here you rename a rig
 
 ## Flats
 
-One rig's flat history: a line stating whether its flats depend on rotator angle and what has been measured, with **Change** for both flat rotation settings, then a session timeline broken into epochs, with a dock per night and filter for reviewing frames, reading that batch's flat verdict, and building or managing a master. Flats has no nav-bar entry of its own; open it for one rig at a time from that rig's card on Equipment, or from the Flats this night section on a session page. See [how long is a flat good for](../calibration/flat-epochs.md) and [what the flat verdicts mean](../calibration/flat-quality-verdicts.md).
+One rig's flat history: **Build masters** in the header; a line stating whether its flats depend on rotator angle and what has been measured, with **Change** for both flat rotation settings; a line with the rig's flat light source, dew setting, target level and what to do when both halves are clean; **Delete problematic flats** and **Delete mastered flats**; then a session timeline broken into epochs, with a dock per night and filter for reviewing frames, reading that batch's flat verdict, and building or managing a master. Flats has no nav-bar entry of its own; open it for one rig at a time from that rig's card on Equipment, or from the Flats this night section on a session page. See [how long is a flat good for](../calibration/flat-epochs.md), [what the flat verdicts mean](../calibration/flat-quality-verdicts.md) and [how to free the disk space your flats take](../calibration/delete-flats.md).
+
+## Build masters
+
+One rig's checklist of every flat master it could build over a window of nights, opened with **Build masters** on its Flats page. Each row is one master, grouped by night and filter, with its frames, level, verdict, dew check, bias, existing master, output file and the reason it starts checked or unchecked. Check the rows, choose halves and rotation splits, and build them in the background; then review the sessions whose lights use the new masters and delete the window's mastered flats. See [building masters for many nights at once](../calibration/build-flat-masters.md#building-masters-for-many-nights-at-once).
 
 ## The image viewer
 
@@ -49,7 +53,7 @@ A large panel over a target's filter tab, opened with **Integrate aligned frames
 
 ## The Activity tray
 
-A running list of background work, opened from an icon in the header on every screen: scans, re-index passes, star detection, background preparation of new frames, alignment runs, stacks, and update downloads. Open it to watch progress or cancel a job after navigating away from the page that started it. A failed job carries its error on one truncated line; select that line to expand the full text in place, and select it again to collapse it.
+A running list of background work, opened from an icon in the header on every screen: scans, re-index passes, star detection, background preparation of new frames, alignment runs, flat analysis, flat deletes, flat master builds, stacks, and update downloads. Open it to watch progress or cancel a job after navigating away from the page that started it. A failed job carries its error on one truncated line; select that line to expand the full text in place, and select it again to collapse it.
 
 ## Manage Library
 

@@ -26,7 +26,7 @@ Because restoring is always available, there's no reason to hesitate over a bord
 
 ## Delete: permanent, and it changes what is on disk
 
-Delete only appears on frames you've already rejected. It removes the file from disk, along with EigenFrame's tile data for it, and there is no way back afterward.
+Delete only appears on frames you've already rejected. It removes the file from disk, along with EigenFrame's tile data for it, and there is no way back afterward. A file already gone from disk, on a library folder that is not reachable, in cloud storage, or in use by a running build is not deleted: the delete says how many it left and why, and those frames stay as they were.
 
 That is the difference worth understanding. Rejecting records a decision in EigenFrame's catalog. Deleting changes the folder itself, so the cleaner set is what every later read of that folder finds.
 
@@ -35,6 +35,8 @@ A single delete opens a confirmation dialog showing exactly what you're about to
 > **Screenshot:** The permanent-delete confirmation dialog with its preview filmstrip.
 
 A contact sheet's **Delete rejected** action removes every rejected frame in that group in one pass, with the same confirmation dialog (or shift-click to skip it).
+
+For flats, the rig's Flats page permanently deletes rejected, flagged and mastered flats across every night: see [how do I free the disk space my flats take](../calibration/delete-flats.md).
 
 For a larger clear-out across a whole target and filter, spanning every session, there's a heavier confirmation: you have to type the exact frame count into a field before the delete button unlocks. That one has no keyboard shortcut and no shift-click skip, since it can span far more frames than a single session's worth.
 

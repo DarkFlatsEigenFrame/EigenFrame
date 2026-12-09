@@ -24,7 +24,7 @@ Per folder, in **Manage Library**. See [library folders](../library/library-fold
 
 ## Per-rig settings
 
-From the **Equipment** page rig editor. This list matches [rigs and equipment groups](../library/rigs-and-equipment-groups.md) exactly; that page is the fuller explanation of each one.
+From the **Equipment** page rig editor, except the flat settings marked as set on the rig's Flats page. The Equipment page settings match [rigs and equipment groups](../library/rigs-and-equipment-groups.md) exactly; that page is the fuller explanation of each one.
 
 > **Screenshot:** The Equipment page rig editor scrolled to the alignment tolerances.
 
@@ -38,6 +38,10 @@ From the **Equipment** page rig editor. This list matches [rigs and equipment gr
 | Dark set-temp tolerance | How close a dark's set temp must be to a light's for automatic selection | 7°C |
 | Flats depend on rotator angle | Whether only flats within the flat rotation tolerance of a light's rotator angle are assigned automatically: Automatic, Always or Never. See [flats and rotator angle](../calibration/how-calibration-is-assigned.md#flats-and-rotator-angle) | Automatic |
 | Flat rotation tolerance | How many degrees apart two rotator angles can be and still count as the same angle, when a night's flats are grouped and when a flat is matched to a light. Accepts 0.5 to 45; blank uses the default | 5° |
+| Flat light source | How the rig lights its flats: Automatic reads each batch's exposures (one fixed exposure counts as panel flats), Flat panel, or Sky flats. Sky flats are checked for dew. Set on the rig's Flats page | Automatic |
+| This rig never dews | Treats the rig's flats as dew not applicable, so none is flagged for dew. Set on the rig's Flats page | Off |
+| Target level | The range of median flat level, as a share of full scale, a set should fall in. A set outside it reads dim or bright and is left unchecked on Build masters; its flats are not flagged. Set on the rig's Flats page or Build masters. See [the rig's flat settings](../calibration/build-flat-masters.md#the-rigs-flat-settings) | 30 to 70% |
+| When both halves are clean | Whether Build masters starts a night and filter whose evening and morning would both build as two masters or one: **build separately** or **combine**. Set on the rig's Flats page or Build masters | build separately |
 | Star detection | Candidate bounds, acceptance settings, and quality thresholds for star detection. See [star detection and frame quality](../inspect/star-detection-and-frame-quality.md) | Shipped defaults; quality thresholds blank means flagging is off |
 | Alignment tolerances | Rotation and scale a fit may land in and still be plausible, and whether a 180° flip is allowed. See [when frames will not align](../stack/when-frames-will-not-align.md) | Rotation ± 5.0°, Scale ± about 2%, 180° flip allowed |
 | Output pedestal (DN) | Baseline added to a stacked master so the stored image stays positive | 250 |
