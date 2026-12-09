@@ -15,6 +15,8 @@ Everything EigenFrame owns lives under one folder in your per-user application-d
 
 Your frames, masters, and stacks are never inside it. That folder holds only records EigenFrame keeps about them.
 
+To carry it to another computer, see [moving to a new workstation](./move-to-a-new-workstation.md).
+
 ## What's worth backing up
 
 This is state you set yourself. Losing it means redoing work, not just waiting on a rescan.
@@ -44,7 +46,7 @@ This is computed from your frames. Delete it and EigenFrame recomputes it on the
 
 Thumbnails, star catalogs and flat analysis are kept in the `EigenFrame` folder unless you move them to a folder of your own with [Prepared data location](./performance-and-cache.md#prepared-data-on-a-nearly-full-system-drive). With [background preparation](./performance-and-cache.md#have-last-nights-frames-ready-when-you-sit-down) on, they are written for every frame that arrives, about 1.3 MB per light and 0.5 MB per flat, and preparation pauses before the drive holding them runs low.
 
-The tile cache and the prepared data can each live in a folder of their own outside `EigenFrame`, so backing up the `EigenFrame` folder doesn't necessarily capture them. That's fine: neither needs capturing.
+The tile cache and the prepared data can each live in a folder of their own outside `EigenFrame`, so backing up the `EigenFrame` folder doesn't necessarily capture them. The tile cache needs no backup. Back up a prepared data folder of your own along with `EigenFrame`: it holds the thumbnail and surface model of every flat you deleted with **Delete mastered flats**, and those exist nowhere else.
 
 > **Screenshot:** The `EigenFrame` application-data folder open in a file browser.
 
@@ -56,6 +58,7 @@ You lose everything in the first list above: your library folder list, so you'll
 
 ## Related
 
+- [Moving to a new workstation](./move-to-a-new-workstation.md)
 - [Performance and cache](./performance-and-cache.md)
 - [Will this reorganize, move, or damage my library?](../start/what-eigenframe-does-with-your-files.md)
 - [Library folders](../library/library-folders.md)

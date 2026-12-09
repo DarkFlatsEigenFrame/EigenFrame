@@ -85,6 +85,7 @@ Work these in order. Each step depends on the one before it.
 - [Updates](./reference/updates.md)
 - [Diagnostics and telemetry](./reference/diagnostics-and-telemetry.md)
 - [Where EigenFrame stores its data](./reference/where-eigenframe-stores-its-data.md)
+- [Moving to a new workstation](./reference/move-to-a-new-workstation.md)
 - [Glossary](./reference/glossary.md)
 - [Keyboard shortcuts](./reference/keyboard-shortcuts.md)
 

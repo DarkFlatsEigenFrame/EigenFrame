@@ -41,6 +41,10 @@ Windows 10 or later on x64, x64 Linux as an AppImage, or an Apple Silicon Mac (t
 
 On Windows, uninstall EigenFrame the normal way, from Windows Settings or Apps & Features, the same as any installed application. On Linux, there is nothing to uninstall beyond deleting the downloaded AppImage file, since running it never installed anything. On macOS, drag the app from Applications to the Trash. On every platform, EigenFrame's own catalog and cache sit in a separate application-data folder and are untouched by removing the app; see [where EigenFrame stores its data](../reference/where-eigenframe-stores-its-data.md). See [installing EigenFrame](../start/install.md).
 
+## How do I move EigenFrame to a new computer?
+
+Copy your frames to the same paths on the new computer, install EigenFrame there, and replace the new computer's `EigenFrame` application-data folder with the old one before starting it. See [how do I move EigenFrame to a new workstation?](../reference/move-to-a-new-workstation.md)
+
 ## Why is my OS warning me about the installer?
 
 The installer is unsigned on every platform, which is expected rather than a sign of a corrupted download. Windows shows a SmartScreen warning and macOS Gatekeeper blocks a plain double-click; both are one-time, first-install steps. See [installing EigenFrame](../start/install.md).
