@@ -1,6 +1,6 @@
 ---
 title: Keyboard shortcuts
-description: "Every keyboard shortcut in EigenFrame: session navigation, the image viewer, the Alignment Viewer, the stacking lab, delete confirmation, and modal dismissal."
+description: "Every keyboard shortcut in EigenFrame: session navigation, the image viewer, the Alignment Viewer, the stacking lab, Linear processing, delete confirmation, and modal dismissal."
 ---
 
 # Keyboard shortcuts
@@ -61,6 +61,20 @@ Works while the **Integrate aligned frames** panel has keyboard focus.
 Holding a compare slot flips the preview to it and releasing flips back, the same gesture the Alignment Viewer uses for the reference frame.
 
 See [integrate aligned frames](../stack/integrate-aligned-frames.md).
+
+## Linear processing
+
+Suppressed while a text field or picker has focus.
+
+| Key | Action |
+|---|---|
+| **Space** (hold) | Flip to the pinned state; release to flip back |
+| **Delete** or **Backspace** | Remove the selected background point |
+| **Escape** | Step back one level, as below |
+
+**Escape** steps back from the innermost state first. It cancels a drag of a point or the crop in progress; otherwise it returns **Crop** or **Background** mode to **View**; otherwise it stops a comparison with a newer stack; otherwise it closes the page.
+
+See [how do I combine my L, R, G and B masters into a color image?](../stack/linear-processing.md)
 
 ## Permanent-delete confirmation
 

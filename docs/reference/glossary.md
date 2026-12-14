@@ -13,7 +13,7 @@ A [fit](#fit) you confirmed by eye in the Alignment Viewer. An accepted fit is l
 
 ## Activity tray
 
-The running list of background work: scans, re-index passes, star detection, background preparation of new frames, alignment runs, flat analysis, flat deletes, flat master builds, stacks, and update downloads. Open it to watch progress or cancel a job after navigating away from the page that started it.
+The running list of background work: scans, re-index passes, star detection, background preparation of new frames, alignment runs, flat analysis, flat deletes, flat master builds, stacks, color exports, and update downloads. Open it to watch progress or cancel a job after navigating away from the page that started it.
 
 ## Aligned
 
@@ -61,7 +61,7 @@ The badge on a night and filter of flats: **Clean**, **Flagged frames**, **Whole
 
 ## Flip
 
-Holding a control to swap the canvas between the current frame and the [alignment reference](#alignment-reference), then releasing to swap back. The eye catches a misalignment in a flip far faster than in a static comparison. *Flip through* also describes stepping frame by frame through a set to judge them quickly.
+Holding a control to swap the canvas between the current frame and the [alignment reference](#alignment-reference), then releasing to swap back. The eye catches a misalignment in a flip far faster than in a static comparison. *Flip through* also describes stepping frame by frame through a set to judge them quickly. In [Linear processing](#linear-processing), the flip swaps to the pinned state and back.
 
 ## Full-resolution detail
 
@@ -78,6 +78,10 @@ The per-folder filter over which detected kinds of file a [library folder](#libr
 ## Library folder
 
 A folder you have pointed EigenFrame at. It indexes the files where they sit; nothing is moved, copied, or renamed. See [library folders](../library/library-folders.md).
+
+## Linear processing
+
+The full-screen page, opened from the **Color** section of a target's Overview tab, that combines the target's L, R, G and B [masters](#master) into a linear color image and exports it. See [how do I combine my L, R, G and B masters into a color image?](../stack/linear-processing.md)
 
 ## Master
 
@@ -130,6 +134,10 @@ One night on one [rig](#rig). The night boundary is local capture time shifted b
 ## Stack
 
 A combining run and the [master](#master) it produces. Restacking adds a new master rather than replacing the previous one.
+
+## Super luminance
+
+A luminance made from all four of a target's L, R, G and B [masters](#master), weighted for the best signal to noise. [Linear processing](#linear-processing) shows it on its own as **Super luminance** and applies it to the color image as **Super LRGB**. The weights are shown and editable. See [how do I combine my L, R, G and B masters into a color image?](../stack/linear-processing.md)
 
 ## Target
 

@@ -13,6 +13,10 @@ The nav bar runs Targets, Sessions, Artifacts, Stacks, and Equipment, in that or
 
 The landing page of the library: one card per object per rig, sorted by when you last shot it. Each card totals its hours and shows a strip of thumbnails per filter. Click a card to open the target detail page, which adds an Overview tab and one tab per filter; a filter tab is where you inspect frames, evaluate alignment, and integrate a stack, and its calibration status line reports any lights that were reassigned a different flat, with **Restore previous**. See [targets](../library/targets.md), [review a project](../inspect/review-a-project.md), and [choose an alignment reference](../stack/choose-an-alignment-reference.md).
 
+## Linear processing
+
+A full-screen page over a target, opened from the **LRGB** row in the **Color** section of the target's Overview tab once the target has an L, R, G and B master. The toolbar holds the modes **View**, **Crop** and **Background**: the crop as the image, the crop handles, and the background points. The panel holds the input cards with **Show alone** and any newer stack to **Compare** or **Use**, the views with **Hold to flip**, **Pin for flip** and **Side by side**, the **Gradient** switch, the crop size, the stretch, **White balance**, **Super luminance weights**, the noise readout, the **Exports** list with **Set as target thumbnail**, and **Export** at its foot. See [how do I combine my L, R, G and B masters into a color image?](../stack/linear-processing.md)
+
 ## Sessions
 
 A list of every night you have cataloged, newest first, one card per date. Click a date to open the session page: one rig's night at a time, with sky conditions, calibration status, and calibrated contact sheets for catching a bad flat before you stack. See [sessions](../library/sessions.md) and [review a night](../inspect/review-a-night.md).
@@ -53,7 +57,7 @@ A large panel over a target's filter tab, opened with **Integrate aligned frames
 
 ## The Activity tray
 
-A running list of background work, opened from an icon in the header on every screen: scans, re-index passes, star detection, background preparation of new frames, alignment runs, flat analysis, flat deletes, flat master builds, stacks, and update downloads. Open it to watch progress or cancel a job after navigating away from the page that started it. A failed job carries its error on one truncated line; select that line to expand the full text in place, and select it again to collapse it.
+A running list of background work, opened from an icon in the header on every screen: scans, re-index passes, star detection, background preparation of new frames, alignment runs, flat analysis, flat deletes, flat master builds, stacks, color exports, and update downloads. Open it to watch progress or cancel a job after navigating away from the page that started it. A failed job carries its error on one truncated line; select that line to expand the full text in place, and select it again to collapse it.
 
 ## Manage Library
 

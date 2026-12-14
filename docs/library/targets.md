@@ -45,7 +45,7 @@ A status badge on the right reads one of three states: **Stacked** once the targ
 
 ## Opening a target
 
-Click a card to open its target page. The header carries the alignment reference and the status badge; the tabs below it are **Overview**, a per-filter coverage summary for the whole target, then one tab per filter you have data for. Each filter tab is the workbench for that filter's frames and masters, covered in [culling frames](../inspect/culling-frames.md), [choosing an alignment reference](../stack/choose-an-alignment-reference.md) and the stacking pages.
+Click a card to open its target page. The header carries the alignment reference and the status badge; the tabs below it are **Overview**, a per-filter coverage summary for the whole target, then one tab per filter you have data for. Each filter tab is the workbench for that filter's frames and masters, covered in [culling frames](../inspect/culling-frames.md), [choosing an alignment reference](../stack/choose-an-alignment-reference.md) and the stacking pages. Once the target has an L, R, G and B master, Overview also carries a **Color** section that opens [Linear processing](../stack/linear-processing.md).
 
 ## Related
 

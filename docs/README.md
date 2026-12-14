@@ -19,6 +19,8 @@ EigenFrame is astrophotography preprocessing for monochrome XISF and FITS librar
 
 **Register and stack.** Frames are fitted to one alignment reference per target and rig from the star catalogs alone. Flip any frame against the reference to judge the fit yourself, then accept, lock or reset it. Integration applies calibration inline, with pixel repair, quality weighting, localized normalization and tunable rejection, dialed in against a single-tile stacking lab before you commit the full stack.
 
+**Compose color.** Combine a target's L, R, G and B masters into RGB, LRGB or Super LRGB, with each master's background set from points you place across the frame. Compare the versions at one stretch with a noise readout, compare a newer stack of one master before you use it, and export a cropped linear color XISF.
+
 **Organize itself.** Rigs, sessions and targets are discovered from your headers. Nothing is moved, copied, renamed or uploaded.
 
 ## Get started
@@ -76,6 +78,7 @@ Work these in order. Each step depends on the one before it.
 - [Stack presets](./stack/stack-presets.md)
 - [Where stacks are saved](./stack/where-stacks-are-saved.md)
 - [Find and manage your stacks](./stack/find-and-manage-your-stacks.md)
+- [Linear processing](./stack/linear-processing.md)
 
 ## Reference
 

@@ -9,7 +9,7 @@ EigenFrame catalogs two formats today: **monochrome XISF** and **monochrome FITS
 
 Two formats fall outside that: one-shot-colour or Bayer-matrix data, and camera raw (CR2, NEF, ARW, DNG and similar vendor formats). In practice, captures straight off an ASIAIR or a DSLR are not served today.
 
-Colour data is caught rather than misread. A FITS file that declares a `BAYERPAT` keyword, or whose `NAXIS3` is greater than 1, is set aside during the scan with the reason attached and shows up as Unclassified, so it is never decoded as luminance. See [troubleshooting](../help/troubleshooting.md) for what to do next.
+Color data is caught rather than misread. A FITS file that declares a `BAYERPAT` keyword, or whose `NAXIS3` is greater than 1, is set aside during the scan with the reason attached and shows up as Unclassified, so it is never decoded as luminance. See [troubleshooting](../help/troubleshooting.md) for what to do next. A color XISF that EigenFrame wrote from a target's Linear processing page is cataloged with that target and listed under **Exports** on that page; see [how do I combine my L, R, G and B masters into a color image?](../stack/linear-processing.md)
 
 > **Screenshot:** An Unclassified row showing the color-FITS refusal reason.
 
