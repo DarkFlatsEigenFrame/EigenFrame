@@ -42,7 +42,7 @@ A session is one night for one rig. EigenFrame assigns the session date by takin
 
 ## Thumbnails are black
 
-Linear data renders black until it is stretched. Adjust the black clip and stretch factor in the viewer, and save the result to the rig so every frame on it opens the same way. The stretch is a display transform only, so it changes what you see and never the stored pixel values. If a frame is still black after the data has loaded and the stretch has settled, check that it isn't genuinely blank.
+Linear data renders black until it is stretched. Adjust the black point and midtone in the viewer, and save the result to the rig so every frame on it opens the same way. The stretch is a display transform only, so it changes what you see and never the stored pixel values. If a frame is still black after the data has loaded and the stretch has settled, check that it isn't genuinely blank.
 
 ## A thumbnail says "Can't read this file"
 
@@ -76,7 +76,7 @@ For the full decision tree, see [when frames will not align](../stack/when-frame
 
 ## My stack is sharp in the middle and soft in the corners
 
-The fits read Aligned and the corners still drift a pixel or two. That is the field itself rather than a bad match: refraction compresses a field shot low in the sky, and a meridian flip turns the corner pattern of the optics with the camera. Press **G** in the Alignment Viewer for the corners grid to see it, choose **Rig** under **Distortion correction** and press **Apply to set** so the frames it helps drop out of the group, and where the drift follows a flip, stack one side of the meridian at a time from the **Mount side** selector in the integrate panel. See [the center is sharp but the corners drift](../stack/when-frames-will-not-align.md#the-center-is-sharp-but-the-corners-drift).
+The fits read Aligned and the corners still drift a pixel or two. That is the field itself rather than a bad match: refraction compresses a field shot low in the sky, and a meridian flip turns the corner pattern of the optics with the camera. Press **G** in the Alignment Viewer for the corners grid to see it, choose **Rig** under **Distortion correction** and press **Apply to set** so the frames it helps drop out of the group, and where the drift follows a flip, stack one side of the meridian at a time from the **Mount side** selector in the stacking lab. See [the center is sharp but the corners drift](../stack/when-frames-will-not-align.md#the-center-is-sharp-but-the-corners-drift).
 
 ## A stack swirls or has dark holes near the corners
 
@@ -85,6 +85,8 @@ A stacked master whose corners swirl, smear into arcs, or carry empty holes was 
 ## A stack failed or was cancelled
 
 A stack fails when one of its source frames couldn't be prepared, usually a decode failure on that specific file. The failure names the artifact involved, so you can go straight to it instead of guessing. Reject that source and rerun the stack, or investigate the named file (corrupt download, unsupported variant, damaged on disk) if it's unexpected.
+
+If the error begins **Stack source** and says the named file is unreadable, the problem is in the tile cache and the file is fine. Run the stack again.
 
 ## A flat master build failed
 

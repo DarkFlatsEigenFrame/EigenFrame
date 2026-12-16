@@ -50,13 +50,13 @@ Pan and zoom are off while the corners grid is on. The drift hops skip rejected 
 
 ## Stacking lab
 
-Works while the **Integrate aligned frames** panel has keyboard focus.
+The candidate keys work while the lab's preview has keyboard focus.
 
 | Key | Action |
 |---|---|
 | **[** or **←** | Previous candidate settings |
 | **]** or **→** | Next candidate settings |
-| **Escape** | Close the panel |
+| **Escape** | Leave a text field or picker; otherwise end a held compare, then close **Details**, then close the lab |
 
 Holding a compare slot flips the preview to it and releasing flips back, the same gesture the Alignment Viewer uses for the reference frame.
 
@@ -64,11 +64,11 @@ See [integrate aligned frames](../stack/integrate-aligned-frames.md).
 
 ## Linear processing
 
-Suppressed while a text field or picker has focus.
+Suppressed while a text field, a picker or **Per channel** has focus.
 
 | Key | Action |
 |---|---|
-| **Space** (hold) | Flip to the pinned state; release to flip back |
+| **Space** (hold) | Flip to the view the flip button names; release to flip back |
 | **Delete** or **Backspace** | Remove the selected background point |
 | **Escape** | Step back one level, as below |
 

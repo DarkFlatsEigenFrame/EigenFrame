@@ -25,7 +25,7 @@ Clicking the image opens the page too, as does an export's row in the Activity t
 
 ## Inputs
 
-The **Inputs** section holds one card per role, **L**, **R**, **G** and **B**. Each card shows the master's filter and a picker whose text describes the master, for example `23.0h · 230 frames · stacked Dec 12`, or `23.0h · imported` for a master built outside EigenFrame. The picker lists the masters of the role's own filter first, newest first, then every other Light master of the target under **Other masters**. Any master can fill any role. When some of the master's lights have since been reassigned a different flat, the card says how many.
+The **Inputs** section holds one card per role, **L**, **R**, **G** and **B**. Each card shows the master's filter and a picker whose text describes the master, for example `23.0h · 230 frames · stacked Dec 12`, or `23.0h · imported` for a master built outside EigenFrame. The picker lists the masters of the role's own filter first, newest first, then every other Light master of the target under **Other masters**. Any master can fill any role. When some of the master's lights have since been assigned a different flat, a ⚠ on the card says how many, for example **3 of 40 lights have a different flat since this stack.**
 
 A role with no choice of yours takes the master the latest export used for it, or else the newest master of its filter. Once a master fills a role, it stays there until you choose another. A role with no master reads **No master for this filter**.
 
@@ -35,6 +35,8 @@ The four masters must be stacked against the same [alignment reference](./choose
 - **Different image size from the other masters.**
 - **Can't read this file**, when the master's pixels cannot be read.
 - **This master was rejected or deleted. Choose another.**
+
+When the four masters cannot be combined, a line says **These masters cannot be combined.**
 
 When all four masters share a reference other than the target's current one, a line says **These masters use a different alignment reference. Restack them to use the current one.** The page still works on them as they are.
 
@@ -46,7 +48,7 @@ The eye on each card, **Show alone**, shows that master by itself in gray.
 
 When a role's filter has a master stacked after the one in use, its card adds a muted line, for example **Newer stack · Dec 20 · 25.1h**, with **Compare** and **Use**.
 
-**Compare** shows the composition with the newer master in that role, without changing anything saved. The card reads **Comparing L from Dec 20** with **Use** and **Stop comparing**, the canvas carries the same words in its corner, and the noise readout and the Background numbers are the comparison's. Hold **Space** to see the pinned state, by default the composition with the master in use; release to return to the comparison. To export, stop comparing first.
+**Compare** shows the composition with the newer master in that role, without changing anything saved. The card reads **Comparing L from Dec 20** with **Use** and **Stop comparing**, the canvas carries the same words in its corner, and the noise readout and the Background numbers are the comparison's. Hold the flip button or **Space** to see the composition with the master in use; the button names it, for example **Flip to Super LRGB · L from Dec 12**. Release to return to the comparison. To export, stop comparing first.
 
 **Use** puts the newer master into the role and keeps everything else: points, crop, stretch, white balance and weights.
 
@@ -112,9 +114,9 @@ The page opens on **Super LRGB** when the target has points, and on **L** when i
 
 ### Flipping
 
-Hold **Hold to flip**, or hold **Space**, to show the pinned state; release to return. **Space** does nothing while a text field or picker has focus. While the flip is held, the canvas names what it shows in its corner.
+The button under the views names what the flip shows, for example **Flip to LRGB**. Hold it, or hold **Space**, to show that state; release to return. **Space** does nothing while a text field, a picker or **Per channel** has focus. While the flip is held, the canvas names what it shows in its corner.
 
-By default the flip goes to **LRGB** in the color row and to **L** in the gray row, and from those views to **Super LRGB** and **Super luminance**. **Pin for flip** makes what is on screen the pinned state: the view and whether **Gradient** is on. A dot marks the pinned state's view in its row, and when the pin differs in more than the view, a muted line beside **Hold to flip** describes it, for example **LRGB · gradient off**.
+By default the flip goes to **LRGB** in the color row and to **L** in the gray row, and from those views to **Super LRGB** and **Super luminance**. The pin button beside it, **Pin**, makes what is on screen the flip's other side: the view and whether **Gradient** is on. It shows while the screen differs from the pin. A dot marks the view the flip goes to in its row, and when the pin differs in more than the view, the button says so, for example **Flip to LRGB · gradient off**.
 
 Some useful pins:
 
@@ -128,21 +130,15 @@ The flip keeps the stretch of the state on screen, so a difference in brightness
 
 ### Side by side
 
-**Side by side** in the **View** section opens a second pane beside the first, showing the pinned state's view, with its own view picker in the pane's bar. The two panes pan and zoom together. Points, the crop handles and the flip stay on the left pane. **Full-resolution detail** in either pane's bar fetches native tiles for both.
-
-## Stretch
-
-One stretch applies to every view. It is anchored on the L master, so the screen opens looking like the L master does in the image viewer, and a view with less noise looks less noisy. The histogram reads the crop, and its controls work as they do in the [image viewer](../inspect/stretch-and-histogram.md). The stretch starts from the rig's saved stretch, and changes made here are saved with the target, never to the rig.
-
-**Linked** is on by default. Turn it off to stretch each channel of a color view on its own noise; the gray views keep the linked stretch.
+**Side by side** in the **View** section opens a second pane beside the first, showing the view the flip goes to, with its own view picker in the pane's bar. The two panes pan and zoom together. Points, the crop handles and the flip stay on the left pane. **Full-resolution detail** in either pane's bar fetches native tiles for both.
 
 ## White balance
 
 **White balance** holds the R, G and B multipliers. By default, equal signal in R, G and B is white. Type a multiplier and press Enter, or leave the field, to apply it.
 
-**Balance on stars** sets the multipliers from the field stars the four masters share; its tooltip shows the star multipliers and the stars' R/B ratio before you apply them. A ⚠ beside it warns when **The field stars are much redder than white. Balancing on them turns the image blue.** With **Too few matched stars.** the button is unavailable.
+**Set from stars** sets the multipliers from the field stars the four masters share; hover it for the star multipliers and the stars' R/B ratio before you apply them. A ⚠ beside it warns when **The field stars are much redder than white. Balancing on them turns the image blue.** With **Too few matched stars.** the button is unavailable.
 
-Multipliers you set are saved with the target, and **Reset** returns them to the default. A target with no multipliers of its own uses the ones most recently set by **Balance on stars** on another target of the same rig.
+Multipliers you set are saved with the target, and **Reset** returns them to the default. A target with no multipliers of its own uses the ones most recently set by **Set from stars** on another target of the same rig.
 
 ## Super luminance weights
 
@@ -155,10 +151,15 @@ Turn on **Color-exact** for weights that never change the brightness of a color.
 The **Noise** table reads **L**, **RGB luminance** and **Super luminance**:
 
 - **Noise (DN)**, measured on the background boxes.
-- **vs L**, each luminance's signal to noise over the L master's, measured. **Super luminance** at **1.36** carries 1.36 times the signal to noise of L.
-- **Predicted**, the same ratio worked out from each master's own noise, as if the masters shared nothing.
+- **vs L**, each luminance's signal to noise over the L master's, measured. **Super luminance** at **1.36** carries 1.36 times the signal to noise of L. Hover a figure for **Predicted**, the same ratio worked out from each master's own noise, as if the masters shared nothing.
 
-A second table gives the R, G and B noise of each color view. In both tables, and in the Background table, the row of the view on screen is highlighted.
+**Per channel** under the table opens a second one with the R, G and B noise of each color view. In both tables, and in the Background table, the row of the view on screen is highlighted.
+
+## Stretch
+
+One stretch applies to every view. It is anchored on the L master, so the screen opens looking like the L master does in the image viewer, and a view with less noise looks less noisy. The histogram reads the crop, and its controls work as they do in the [image viewer](../inspect/stretch-and-histogram.md). The stretch starts from the rig's saved stretch, and changes made here are saved with the target, never to the rig.
+
+**Linked** is on by default. Turn it off to stretch each channel of a color view on its own noise; the gray views keep the linked stretch.
 
 ## Exporting
 

@@ -15,7 +15,7 @@ A statistical pass finds a pixel that sits far above (hot) or below (cold) its i
 
 Whenever a frame has a dark master assigned, a second pass runs alongside the statistical one: it checks the sites the dark itself flags as defective and adjudicates each one against the light, using a more sensitive threshold since it already has independent evidence the site is bad. This guided pass only touches frames with a dark master; a frame with no dark relies on the statistical pass alone.
 
-> **Screenshot:** The Pixel Repair block in the integrate panel with hot and cold enabled.
+> **Screenshot:** The Pixel Repair block in the stacking lab's Settings tab with hot and cold enabled.
 
 ## Why it runs before rejection, not instead of it
 
@@ -33,7 +33,7 @@ Raise Hot σ or Cold σ if repair is eating real signal, a dense star field losi
 
 ## Where the controls live
 
-The **Pixel Repair** block sits in the settings column of the [integrate panel](./integrate-aligned-frames.md), alongside rejection, normalization and quality weighting. Settings there are per stacking session; use [stack presets](./stack-presets.md) to carry a tuned set of thresholds across targets on the same rig.
+The **Pixel Repair** block sits in the Settings tab of the [stacking lab](./integrate-aligned-frames.md), alongside rejection, normalization and quality weighting. Settings there are per stacking session; use [stack presets](./stack-presets.md) to carry a tuned set of thresholds across targets on the same rig.
 
 ## Related
 

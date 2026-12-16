@@ -61,7 +61,7 @@ The badge on a night and filter of flats: **Clean**, **Flagged frames**, **Whole
 
 ## Flip
 
-Holding a control to swap the canvas between the current frame and the [alignment reference](#alignment-reference), then releasing to swap back. The eye catches a misalignment in a flip far faster than in a static comparison. *Flip through* also describes stepping frame by frame through a set to judge them quickly. In [Linear processing](#linear-processing), the flip swaps to the pinned state and back.
+Holding a control to swap the canvas between the current frame and the [alignment reference](#alignment-reference), then releasing to swap back. The eye catches a misalignment in a flip far faster than in a static comparison. *Flip through* also describes stepping frame by frame through a set to judge them quickly. In [Linear processing](#linear-processing), the flip swaps to the state its button names, for example **Flip to LRGB**, and back.
 
 ## Full-resolution detail
 
@@ -89,7 +89,7 @@ A combined calibration or integrated frame: a master bias, dark, or flat, or a s
 
 ## Mount side
 
-Which side of the meridian a frame was shot on, East or West, read from the frame header. A flip turns the camera 180° in the field, so the two sides can carry different corner distortion; the integrate panel can stack one side at a time. See [how do I stack](../stack/integrate-aligned-frames.md#stacking-one-side-of-the-meridian).
+Which side of the meridian a frame was shot on, East or West, read from the frame header. A flip turns the camera 180° in the field, so the two sides can carry different corner distortion; the stacking lab can stack one side at a time. See [how do I stack](../stack/integrate-aligned-frames.md#stacking-one-side-of-the-meridian).
 
 ## Optical-train change
 

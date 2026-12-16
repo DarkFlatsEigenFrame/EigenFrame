@@ -13,7 +13,7 @@ Every frame is fitted against one reference, so a weak reference drags every fit
 
 Open the reference frame and judge it on its own merits, then pick a better one from the viewer or from Cull by metric. See [what is the alignment reference and how do I change it](./choose-an-alignment-reference.md).
 
-A reference can also be a rejected frame. Its stars still drive every fit even though it never enters a stack, and the target page flags this directly with a re-anchor link. See [if your reference gets rejected](./choose-an-alignment-reference.md#if-your-reference-gets-rejected).
+A reference can also be a rejected frame. Its stars still drive every fit even though it never enters a stack, and the target page flags this with **Choose another reference**. See [if your reference gets rejected](./choose-an-alignment-reference.md#if-your-reference-gets-rejected).
 
 ## Is the star detection stale?
 
@@ -61,7 +61,7 @@ For two or three frames rather than a filter, **Per-frame (advanced)** fits each
 
 A correction that would move pixels too far, fold the image, or leave the corners no better than the plain fit is refused, and those frames stay on their plain fit and stay in the group.
 
-**Stack one side of the meridian at a time.** Where the drift follows the flip, the **Mount side** selector in the integrate panel stacks East or West alone. See [how do I stack](./integrate-aligned-frames.md#stacking-one-side-of-the-meridian). Two masters, one per side, keep two different corner patterns from being averaged into one.
+**Stack one side of the meridian at a time.** Where the drift follows the flip, the **Mount side** selector in the stacking lab stacks East or West alone. See [how do I stack](./integrate-aligned-frames.md#stacking-one-side-of-the-meridian). Two masters, one per side, keep two different corner patterns from being averaged into one.
 
 ## What Out of band is actually telling you
 

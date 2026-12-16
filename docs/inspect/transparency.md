@@ -27,7 +27,7 @@ Transparency needs matched stars, and matches only exist once a frame has an ali
 
 Transparency also sets how much a frame counts in a stack. A frame dimmed by haze supplies less signal for the same noise, so its weight falls in proportion to its Transparency. A frame without a value is weighted by its noise alone.
 
-A frame can show a Transparency value in Cull by metric that the stack does not use: the stack weights it by noise alone until its stars are detected again. The integrate panel's **Ranking** tab counts the frames whose Transparency the weight uses and offers **Detect stars on N frames**, which detects stars again on just the frames left out and measures them. See [quality weighting](../stack/quality-weighting.md).
+A frame can show a Transparency value in Cull by metric that the stack does not use: the stack weights it by noise alone until its stars are detected again. The stacking lab's **Ranking** tab counts the frames whose Transparency the weight uses and offers **Detect stars on N frames**, which detects stars again on just the frames left out and measures them. See [quality weighting](../stack/quality-weighting.md).
 
 ## Using it to cull
 

@@ -1,6 +1,6 @@
 ---
 title: Everything's black. How do I see it?
-description: The stretch widget in the viewer's Interaction panel, its black point, stretch factor and white point handles, the clipped-highlight readout, and saving a look to a rig.
+description: The stretch widget in the viewer's Interaction panel, its black point, midtone and white point handles, the clipped-highlight readout, and saving a look to a rig.
 ---
 
 # Everything's black. How do I see it?
@@ -11,19 +11,19 @@ A linear frame is almost all near-black pixels with faint signal buried close to
 
 ## The widget
 
-The widget draws the frame's histogram with the current transfer curve over it. Three handles sit on it. The two feet drag horizontally along the intensity axis, rightward to increase; the handle on the curve drags vertically. The readout beneath the widget states it as *drag ↔ feet: black / white point · drag ↕ curve: faint lift*.
+The widget draws the frame's histogram with the current transfer curve over it. Three handles sit on it. The two feet drag horizontally along the intensity axis, rightward to increase; the handle on the curve drags vertically. Hover the histogram for the same in short: **Drag the feet sideways for black and white point. Drag the curve up for faint lift.** The readout beneath it gives each handle's value.
 
-- **Black point** (the blue foot at the baseline, at the dark end). Drag right to clip more of the shadow away; drag left to lift the noise floor into view. Reads as *black* in MAD units below the median.
-- **Stretch factor** (the yellow dot on the curve, over the median). Drag up to brighten faint signal further; drag down to pull it back. Reads as *stretch*, a target background level.
-- **White point** (the pale grip at the top of the axis, at the bright end). Drag right for more highlight headroom, which keeps star cores and bright nebulosity off pure white; drag left to bring the bright end in and raise contrast. Reads as *white* in MAD units above the median.
+- **Black point** (the blue foot at the baseline, at the dark end). Drag right to clip more of the shadow away; drag left to lift the noise floor into view. Reads as **Black** in MAD units below the median.
+- **Midtone** (the yellow dot on the curve, over the median). Drag up to brighten faint signal further; drag down to pull it back. Reads as **Midtone**, a target background level.
+- **White point** (the pale grip at the top of the axis, at the bright end). Drag right for more highlight headroom, which keeps star cores and bright nebulosity off pure white; drag left to bring the bright end in and raise contrast. Reads as **White** in MAD units above the median.
 
 All three are relative to the frame's own median and MAD, so the same handle positions look right across frames of different exposure and background level without re-anchoring by hand.
 
-Moving the white point changes the highlights only. The background holds where the stretch factor puts it, so the three handles are independent: noise floor, background brightness, highlight headroom.
+Moving the white point changes the highlights only. The background holds where the midtone puts it, so the three handles are independent: noise floor, background brightness, highlight headroom.
 
 ## Clipped highlights
 
-Next to the white readout, *clip* is the share of sampled pixels sitting above the white point, the part of the frame being drawn as pure white. On a light frame a few hundredths of a percent is star cores and is normal. Whole percents means nebulosity is blowing out, and the white point wants to go up.
+When any sampled pixel sits above the white point, **Clip** appears next to the white readout with their share, the part of the frame being drawn as pure white. On a light frame a few hundredths of a percent is star cores and is normal. Whole percents means nebulosity is blowing out, and the white point wants to go up.
 
 ## Save to rig, and Reset
 

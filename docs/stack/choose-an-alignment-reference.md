@@ -53,11 +53,11 @@ When a target has neither masters nor existing fits, there is nothing to report 
 
 ## If your reference gets rejected
 
-You can reject the frame that is currently the reference. It stays the anchor: its stars still drive every fit on the target, even though it is excluded from the stack itself. The target page says so directly and offers the fix:
+You can reject the frame that is currently the reference. Its stars still drive every fit on the target, even though it is excluded from the stack itself. The target page and the stacking lab say so and offer the fix:
 
-> ⚠ Your anchor is a rejected frame. Its stars still drive every alignment. Re-anchor to a frame that's in the stack.
+> ⚠ The alignment reference is a rejected frame.
 
-**Re-anchor** takes you to the reference badge, where **Revert to auto** picks the best non-rejected sub. To pick a specific frame instead, set it from the viewer or Cull by metric as above.
+**Choose another reference** takes you to the reference badge, where **Revert to auto** picks the best non-rejected sub. To pick a specific frame instead, set it from the viewer or Cull by metric as above.
 
 ## If you want to delete your reference
 

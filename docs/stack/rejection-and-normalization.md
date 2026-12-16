@@ -17,7 +17,7 @@ Rejection decides, pixel by pixel, which of the samples across your frames get t
 
 **Sigma Clipping.** The default. Iteratively rejects samples that fall outside **Low σ** / **High σ** of a robust central value for that pixel, refitting on the survivors for up to **Max iter** passes. Shipped defaults are 3.0 low, 3.0 high, 5 iterations. This is where most stacks should stay: it clears satellite and aircraft trails, cosmic ray hits and other transients without needing a large number of frames to do it.
 
-> **Screenshot:** The integration settings column with Sigma Clipping selected and its low, high and iteration fields.
+> **Screenshot:** The stacking lab's Settings tab with Sigma Clipping selected and its low, high and iteration fields.
 
 **Linear Fit Clipping.** Fits a line to each pixel's samples, sorted by value, and rejects outliers from their distance to that fit rather than from a single central value. It shares the same **Low σ** / **High σ** / **Max iter** controls as Sigma Clipping. Reach for it on a stack with a heavy, asymmetric outlier population, plane-heavy skies, a dense run of satellite passes, or subs shot under noticeably uneven conditions, where a plain sigma clip's single center gets dragged around by the tail.
 
@@ -35,7 +35,7 @@ Normalization brings every frame to a shared level before combining, so the comb
 
 **Localized.** Models each frame's background and brightness region by region and matches those regions against a shared reference background, added back once the frames are combined. It sits in the same select as the four methods above and supersedes them: pick it and it is the normalization in force.
 
-Reach for it when your background varies across the frame: a light-pollution gradient that slopes corner to corner, moon glow brighter on one side than the other, or vignetting residue left over from your flats. The app describes it the same way in the panel:
+Reach for it when your background varies across the frame: a light-pollution gradient that slopes corner to corner, moon glow brighter on one side than the other, or vignetting residue left over from your flats. The app describes it the same way in the stacking lab:
 
 > Matches background and brightness across each part of the frame, best for gradients like light pollution, moon, or vignetting.
 

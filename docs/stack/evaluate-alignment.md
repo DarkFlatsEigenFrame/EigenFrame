@@ -43,9 +43,7 @@ Every frame carries one of five states, shown as a badge on its thumbnail here a
 
 **… Not yet screened.** No fit has been attempted on this frame yet.
 
-Integration draws on the frames in the first two states. The Integrate control below the panel stays closed until there are enough of them, and says so:
-
-`⋯ Integrate unlocks once frames are aligned (reference + at least one aligned frame).`
+Integration draws on the frames in the first two states. **Integrate aligned frames** below the panel stays unavailable until there are enough of them, with **Evaluate alignment to stack.** above it.
 
 ## The Needs attention panel
 

@@ -39,11 +39,11 @@ A completed stack's thumbnail opens the result in the viewer, either from the th
 
 ## Re-running a stack
 
-**↻ Re-run** on a completed or errored calibration master (Bias, Dark, or Flat) submits a new stack with the same source frames and the same settings, adding a fresh entry to the queue rather than replacing the one you re-ran. Light masters do not offer re-run here; rebuild one from the target's [Integrate aligned frames](./integrate-aligned-frames.md) panel instead.
+**↻ Re-run** on a completed or errored calibration master (Bias, Dark, or Flat) submits a new stack with the same source frames and the same settings, adding a fresh entry to the queue rather than replacing the one you re-ran. Light masters do not offer re-run here; rebuild one from the target's [stacking lab](./integrate-aligned-frames.md) instead.
 
 ## Cancelling a running stack
 
-Cancel a stack in progress from the Activity tray, which tracks every background job across the app regardless of which page you're on. A Light master in progress can also be cancelled from the target's Masters mode, described next.
+Cancel a stack in progress from the Activity tray, which tracks every background job across the app regardless of which page you're on. A Light master in progress can also be cancelled from the stacking lab's **Stacks** tab, or from the target's Masters mode, described next.
 
 ## Curating Light masters: Masters mode
 

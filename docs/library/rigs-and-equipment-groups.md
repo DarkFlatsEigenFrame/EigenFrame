@@ -92,7 +92,7 @@ When you log an optical-train change on a rig set to **Always** or **Never**, th
 
 **Stack output paths**, one template per frame type, blank to inherit the library default. See [where stacks are saved](../stack/where-stacks-are-saved.md).
 
-**Integration presets**, the saved stacking settings for this rig. They are created from a target's integrate panel and managed here: rename, edit, set one as the rig's default, or delete.
+**Integration presets**, the saved stacking settings for this rig. They are created from a target's stacking lab and managed here: rename, edit, set one as the rig's default, or delete.
 
 > **Screenshot:** The rig editor scrolled to the calibration match fields and dark set-temp tolerance.
 
