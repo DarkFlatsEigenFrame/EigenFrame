@@ -48,7 +48,7 @@ The eye on each card, **Show alone**, shows that master by itself in gray.
 
 When a role's filter has a master stacked after the one in use, its card adds a muted line, for example **Newer stack · Dec 20 · 25.1h**, with **Compare** and **Use**.
 
-**Compare** shows the composition with the newer master in that role, without changing anything saved. The card reads **Comparing L from Dec 20** with **Use** and **Stop comparing**, the canvas carries the same words in its corner, and the noise readout and the Background numbers are the comparison's. Hold the flip button or **Space** to see the composition with the master in use; the button names it, for example **Flip to Super LRGB · L from Dec 12**. Release to return to the comparison. To export, stop comparing first.
+**Compare** shows the composition with the newer master in that role, without changing anything saved. The card reads **Comparing L from Dec 20** with **Use** and **Stop comparing**, the canvas carries the same words in its corner, and the noise readout and the Background numbers are the comparison's. Hold the flip button or **Space** to see the composition with the master in use; the button names it, for example **Flip to Super LRGB · L from Dec 12**. When both masters were stacked the same day, the time is added, for example **L from Dec 20, 21:14**. Release to return to the comparison. To export, stop comparing first.
 
 **Use** puts the newer master into the role and keeps everything else: points, crop, stretch, white balance and weights.
 
@@ -114,7 +114,7 @@ The page opens on **Super LRGB** when the target has points, and on **L** when i
 
 ### Flipping
 
-The button under the views names what the flip shows, for example **Flip to LRGB**. Hold it, or hold **Space**, to show that state; release to return. **Space** does nothing while a text field, a picker or **Per channel** has focus. While the flip is held, the canvas names what it shows in its corner.
+The button under the views names what the flip shows, for example **Flip to LRGB**. Hold it, or hold **Space**, to show that state; release to return. **Space** does nothing while a text field, a picker, a switch or **Per channel** has focus. While the flip is held, the canvas names what it shows in its corner.
 
 By default the flip goes to **LRGB** in the color row and to **L** in the gray row, and from those views to **Super LRGB** and **Super luminance**. The pin button beside it, **Pin**, makes what is on screen the flip's other side: the view and whether **Gradient** is on. It shows while the screen differs from the pin. A dot marks the view the flip goes to in its row, and when the pin differs in more than the view, the button says so, for example **Flip to LRGB · gradient off**.
 

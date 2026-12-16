@@ -64,11 +64,11 @@ See [integrate aligned frames](../stack/integrate-aligned-frames.md).
 
 ## Linear processing
 
-Suppressed while a text field, a picker or **Per channel** has focus.
+Suppressed while a text field or a picker has focus.
 
 | Key | Action |
 |---|---|
-| **Space** (hold) | Flip to the view the flip button names; release to flip back |
+| **Space** (hold) | Flip to the view the flip button names; release to flip back. Does nothing while a switch or **Per channel** has focus |
 | **Delete** or **Backspace** | Remove the selected background point |
 | **Escape** | Step back one level, as below |
 

@@ -11,7 +11,7 @@ A linear frame is almost all near-black pixels with faint signal buried close to
 
 ## The widget
 
-The widget draws the frame's histogram with the current transfer curve over it. Three handles sit on it. The two feet drag horizontally along the intensity axis, rightward to increase; the handle on the curve drags vertically. Hover the histogram for the same in short: **Drag the feet sideways for black and white point. Drag the curve up for faint lift.** The readout beneath it gives each handle's value.
+The widget draws the frame's histogram with the current transfer curve over it. Three handles sit on it. The two feet drag horizontally along the intensity axis, rightward to increase; the dot on the curve drags vertically. The cursor changes over a handle, and a drag starts there. Hover the histogram for the same in short: **Drag the feet sideways for black and white point. Drag the dot up for faint lift.** The readout beneath it gives each handle's value.
 
 - **Black point** (the blue foot at the baseline, at the dark end). Drag right to clip more of the shadow away; drag left to lift the noise floor into view. Reads as **Black** in MAD units below the median.
 - **Midtone** (the yellow dot on the curve, over the median). Drag up to brighten faint signal further; drag down to pull it back. Reads as **Midtone**, a target background level.
