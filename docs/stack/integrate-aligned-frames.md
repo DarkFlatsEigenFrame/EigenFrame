@@ -5,7 +5,7 @@ description: Opening the stacking lab, dialing settings against a single-tile pr
 
 # How do I stack?
 
-Stacking runs from the target's filter tab, once [alignment](./evaluate-alignment.md) has produced a reference plus at least one Accepted or Aligned frame. Until then **Integrate aligned frames** is unavailable, with **Evaluate alignment to stack.** above it.
+Stacking runs from the target's filter tab, once [alignment](./evaluate-alignment.md) has produced a reference plus at least one Accepted or Aligned frame. Until then **Integrate aligned frames** is unavailable, and before any frame in the filter has been screened, **Evaluate alignment to stack.** sits above it.
 
 Press **Integrate aligned frames**. While a stack of the filter runs, the button reads **Stacking · Open the lab**, and once the filter has a stacked master, **Stacked ✓ · Open the lab**. The stacking lab fills the screen over the target page, titled with the object, the filter and **Stacking lab**: the single-tile lab on the left, a panel on the right with four tabs, **Settings**, **Ranking**, **Flats** and **Stacks**, and **Integrate N frames** at the foot of the panel. **✕**, Escape or Back closes it. A reload keeps it open.
 

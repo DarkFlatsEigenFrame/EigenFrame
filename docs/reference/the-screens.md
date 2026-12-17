@@ -11,7 +11,7 @@ The nav bar runs Targets, Sessions, Artifacts, Stacks, and Equipment, in that or
 
 ## Targets
 
-The landing page of the library: one card per object per rig, sorted by when you last shot it. Each card totals its hours and shows a strip of thumbnails per filter. Click a card to open the target detail page, which adds an Overview tab and one tab per filter; a filter tab is where you inspect frames, evaluate alignment, and integrate a stack, and its calibration status line reports any lights that were reassigned a different flat, with **Restore previous**. See [targets](../library/targets.md), [review a project](../inspect/review-a-project.md), and [choose an alignment reference](../stack/choose-an-alignment-reference.md).
+The landing page of the library: one row per object per rig, sorted by when you last shot it. Each row shows a thumbnail, the total integration, and the hours per filter in columns that line up down the list. Click a row to open the target detail page, which adds an Overview tab and one tab per filter; a filter tab is where you inspect frames, evaluate alignment, and integrate a stack, and its calibration status line reports any lights that were reassigned a different flat, with **Restore previous**. See [targets](../library/targets.md), [review a project](../inspect/review-a-project.md), and [choose an alignment reference](../stack/choose-an-alignment-reference.md).
 
 ## Linear processing
 

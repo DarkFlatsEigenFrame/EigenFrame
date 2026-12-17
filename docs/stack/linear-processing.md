@@ -171,7 +171,7 @@ The export runs in the background as a row in the Activity tray, where **Stop** 
 
 ### The target's thumbnail
 
-**Set as target thumbnail** on an export's row makes that export the thumbnail of the target's card; a ✓ then marks the row. **Change card thumbnail** on the target page lists the target's exports ahead of its frames, so you can pick another or clear the choice there.
+**Set as target thumbnail** on an export's row makes that export the target's thumbnail on the Targets list; a ✓ then marks the row. **Change card thumbnail** on the target page lists the target's exports ahead of its frames, so you can pick another or clear the choice there.
 
 ## Related
 

@@ -100,7 +100,7 @@ When you log an optical-train change on a rig set to **Always** or **Never**, th
 
 There is no single global rig switch. Each page filters by rig in the way that suits it:
 
-- **Targets** carries a row of rig chips above the list, with **All rigs** to clear the filter.
+- **Targets** has a rig menu beside its search box, with **All rigs** to clear the filter.
 - **Sessions** shows one rig's night at a time; a selector in the session header switches rigs, and moves the date scrubber to that rig's own history.
 - **Stacks** has a rig dropdown in its filter bar.
 - **Flats** is opened for one rig, from its Equipment card or from a session.

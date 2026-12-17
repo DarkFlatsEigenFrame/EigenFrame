@@ -19,13 +19,17 @@ Evaluation is per filter. Start Ha, move to the OIII tab, start that too, and bo
 
 ## Watching it run
 
-While a run is active the panel header reports live progress, and keeps reporting it if you navigate away and come back:
+While a run is active the panel header shows its progress, and keeps showing it if you navigate away and come back:
 
-`● evaluating alignment… 148/312 · on Ha · 141 fit`
+`Aligning 148 of 312`
 
-**⏹ Stop** ends the run. Frames already fitted keep their fits; the rest are skipped, and running Evaluate again picks them up. When the run finishes the header settles into a standing tally for the filter:
+**Stop** ends the run. Frames already fitted keep their fits; the rest are skipped, and running Evaluate again picks them up. **Detect stars on N frames** in the stacking lab shows its progress in the same place, as `Detecting stars 3 of 8`.
 
-`312/312 evaluated · 298 fit · 14 failed`
+Once the run ends, the header settles on one of three readouts, counted over the frames that stack: the filter's lights that are not rejected, with the reference counted as aligned.
+
+- `✓` when every frame is aligned. Hover it for the count. It stays hidden while the reference is a rejected frame, and the warning about that shows below the header instead ([if your reference gets rejected](choose-an-alignment-reference.md#if-your-reference-gets-rejected)).
+- `⚠ N not yet screened` when some frames have no fit attempted yet, after a stopped run or once new frames arrive. **Evaluate alignment** picks them up.
+- Nothing, when frames need a look. The **Needs attention** panel below lists them.
 
 > **Screenshot:** Target filter tab, the Alignment panel mid-run with the live progress counter and the Stop control.
 
@@ -43,7 +47,7 @@ Every frame carries one of five states, shown as a badge on its thumbnail here a
 
 **… Not yet screened.** No fit has been attempted on this frame yet.
 
-Integration draws on the frames in the first two states. **Integrate aligned frames** below the panel stays unavailable until there are enough of them, with **Evaluate alignment to stack.** above it.
+Integration draws on the frames in the first two states. **Integrate aligned frames** below the panel stays unavailable until there are enough of them. Before any frame in the filter has been screened, **Evaluate alignment to stack.** sits above it.
 
 ## The Needs attention panel
 
